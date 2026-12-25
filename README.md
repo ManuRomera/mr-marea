@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
   <img alt="Foundry VTT v13 | v14" src="https://img.shields.io/badge/Foundry%20VTT-v13%20%7C%20v14-F5C518?style=for-the-badge">
+  <a href="https://github.com/ManuRomera/mr-marea/releases"><img alt="Descargas · Downloads" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-marea.svg"></a>
   <img alt="dnd5e 5.3+" src="https://img.shields.io/badge/dnd5e-5.3%2B-8B1E1E?style=for-the-badge">
   <img alt="Reglas · Rules 2024" src="https://img.shields.io/badge/reglas%20%C2%B7%20rules-2024-2B3540?style=for-the-badge">
   <img alt="MR- Dirección" src="https://img.shields.io/badge/MR--%20Direcci%C3%B3n-integrado-2a666a?style=for-the-badge">
