@@ -1,0 +1,52 @@
+/* Capa MR · línea MR Fantasía (gouache editorial). Generada por Trabajo FANTASIA/tools/mejorar.py.
+   1) Diarios de la aventura: letra y color de la línea.
+   2) Piel de fichas, tarjetas de tirada y diálogos de dnd5e (ajuste de cliente «piel»), clara u oscura.
+   Nunca se toca la fuente de los iconos de la cabecera (cerrar, menú). */
+@font-face { font-family: "MRF Fell"; src: url("../assets/fonts/IMFellEnglish-Regular.ttf") format("truetype"); font-display: swap; }
+
+:root {
+  --mrf-papel: #f2eadb;
+  --mrf-papel-2: #e4d7bf;
+  --mrf-tinta: #2a2420;
+  --mrf-acento: #2a666a;
+  --mrf-oro: #a8712f;
+  --mrf-cabecera: #17313a;
+}
+.theme-dark, body.theme-dark {
+  --mrf-papel: #1f1b19;
+  --mrf-papel-2: #28221f;
+  --mrf-tinta: #ece2cf;
+  --mrf-acento: #7cc0bd;
+  --mrf-oro: #dcae6a;
+  --mrf-cabecera: #15110f;
+}
+
+/* ---------- diarios de la aventura ---------- */
+.mrf-diario .journal-entry-page h1, .mrf-diario .journal-entry-page h2,
+.mrf-diario .journal-entry-page h3, .mrf-diario .journal-entry-page h4 { font-family: "MRF Fell", serif; letter-spacing: .01em; color: var(--mrf-acento); }
+.mrf-diario .journal-entry-page h1 { border-bottom: 2px solid var(--mrf-oro); }
+.mrf-diario .journal-entry-page blockquote { border-left: 4px solid var(--mrf-oro); font-family: "MRF Fell", serif; font-size: 1.08em; }
+.mrf-diario .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- piel de dnd5e ---------- */
+body.mrf-piel-on .mrf-piel { --dnd5e-color-gold: var(--mrf-oro); }
+body.mrf-piel-on .application.mrf-piel > .window-header {
+  background: linear-gradient(90deg, var(--mrf-cabecera), color-mix(in oklab, var(--mrf-cabecera), var(--mrf-acento) 35%));
+  color: #f4e8d0;
+  border-bottom: 2px solid var(--mrf-oro);
+}
+body.mrf-piel-on .application.mrf-piel > .window-header .window-title { font-family: "MRF Fell", serif; letter-spacing: .03em; }
+body.mrf-piel-on .application.mrf-piel.dialog .window-content,
+body.mrf-piel-on .application.mrf-piel.roll-configuration .window-content {
+  background: linear-gradient(180deg, var(--mrf-papel), var(--mrf-papel-2));
+  color: var(--mrf-tinta);
+}
+body.mrf-piel-on .mrf-piel button:not(.header-control):hover { box-shadow: 0 0 6px color-mix(in oklab, var(--mrf-oro), transparent 40%); }
+
+/* tarjetas del chat */
+body.mrf-piel-on .chat-message.mrf-piel {
+  border-left: 4px solid var(--mrf-acento);
+  background-image: linear-gradient(180deg, color-mix(in oklab, var(--mrf-papel), transparent 30%), color-mix(in oklab, var(--mrf-papel-2), transparent 30%));
+}
+body.mrf-piel-on .chat-message.mrf-piel .dice-total { border-color: var(--mrf-oro); }
+body.mrf-piel-on .chat-message.mrf-piel .message-sender { font-family: "MRF Fell", serif; }

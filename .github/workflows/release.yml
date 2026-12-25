@@ -1,0 +1,27 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build ZIPs (same script as local, checks every asset path)
+        run: python3 tools/zip.py
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(jq -r .version module.json); TAG="v$V"
+          if [ "${GITHUB_REF_TYPE}" = tag ]; then test "${GITHUB_REF_NAME}" = "$TAG"; fi
+          awk -v v="$V" '$0 == "## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notes.md
+          FILES="dist/*.zip module.json docs/pack/ES/Libro-de-aventura.pdf docs/pack/EN/Adventure-Book.pdf"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" $FILES --clobber && gh release edit "$TAG" --notes-file notes.md
+          else
+            gh release create "$TAG" $FILES --title "$(jq -r .title module.json) v$V" --notes-file notes.md
+          fi

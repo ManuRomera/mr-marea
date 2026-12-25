@@ -1,0 +1,25 @@
+La marea de los nombres
+MR Ready to Play · MR Fantasía · 1.6.0
+Aventura independiente para Foundry VTT · compatible con 5e (reglas de 2024)
+Nivel 1 · 4 jugadores · 100–140 min
+
+QUÉ INCLUYE
+• ES/Libro-de-aventura.pdf: un solo libro con la guía de dirección, las fichas y los documentos de juego. Entra por el índice y usa el enlace al anexo para saltar a fichas y pistas. El libro entero es para quien dirige; comparte solo los archivos sueltos que toque.
+• ES/PJ/: 4 fichas individuales. Puedes usarlas o jugar con personajes propios del nivel indicado.
+• ES/Handouts/: 3 pistas en forma de documentos; 1 con reverso por separado. Muestra cada pieza solo al descubrirla.
+• Foundry/mr-marea-1.6.0.zip: módulo instalable con escenas ilustradas, planos tácticos, tokens, actores, objetos, diarios y audio. No hay que subir los PDF a Foundry.
+
+INSTALA Y ARRANCA
+1. Necesitas Foundry VTT 13 o 14 con licencia, el sistema dnd5e 5.3 o posterior (selecciona las reglas modernas de 2024) y MR Dirección 0.18.3 o posterior (gratuito). Recomendado: Party Corner Portraits+ para los retratos del grupo.
+   Sistema 5e: https://foundryvtt.com/packages/dnd5e
+   MR Dirección: https://github.com/ManuRomera/mr-direccion/releases
+   Party Corner Portraits+: https://github.com/ManuRomera/party-corner-portraits-plus/releases
+2. Descomprime el módulo que hay en Foundry/. Copia la carpeta mr-marea dentro de Data/modules en los datos de usuario de Foundry. El manifiesto debe quedar en Data/modules/mr-marea/module.json. Si tu proveedor de alojamiento restringe el acceso a archivos, usa su gestor o instalador. Ubicación de los datos: https://foundryvtt.com/article/configuration/
+3. Recarga Foundry. Crea un mundo de prueba de 5e, activa la aventura y MR Dirección en Gestionar módulos y abre Configurar ajustes → MR · Importar aventura. Elige castellano. Para inglés, crea un mundo aparte.
+4. Abre el diario Guía de dirección y sigue el enlace de apertura. Si usáis los pregenerados, asigna cada personaje a su jugador. Comprueba la vista de jugador y el volumen antes de empezar.
+5. En MR Dirección, Ayudas comparte solo la pista que elijas. Imágenes permite fijarla en la escena y retirarla después. Si tiene dos caras, muestra el reverso al girarla. Entrar en una escena no revela ninguna pista.
+
+SI ACTUALIZAS UN MUNDO EXISTENTE
+Haz una copia antes de sustituir la carpeta del módulo y recarga Foundry. La actualización no sobrescribe los documentos importados ni los ajustes de MR Dirección que hayas editado por escena. Si en una escena con ajustes propios no sale un botón de pista, añádelo desde su editor en MR Dirección o muestra la imagen del diario. No borres el mundo en marcha ni lo reimportes para renovar una imagen.
+
+Créditos y atribución: CREDITS.md. Producto no oficial; el sistema y MR Dirección se instalan por separado.

@@ -1,0 +1,25 @@
+The Tide of Names
+MR Ready to Play · MR Fantasía · 1.6.0
+Independent adventure for Foundry VTT · compatible with 5e (2024 rules)
+Level 1 · 4 players · 100–140 min
+
+WHAT'S INCLUDED
+• EN/Adventure-Book.pdf: one book containing the GM guide, the character sheets and the in-world handouts. Open the contents and use the appendix link to jump to the sheets and clues. Keep the complete book with the GM and share individual files only as needed.
+• EN/PJ/: 4 individual character sheets. Use them or bring your own characters of the indicated level.
+• EN/Handouts/: 3 in-world clues; 1 with a separate reverse side. Show each only when found.
+• Foundry/mr-marea-1.6.0.zip: installable module. Includes illustrated scenes, tactical maps, tokens, actors, items, journals and audio. No need to upload PDFs to Foundry.
+
+INSTALL AND START
+1. Requirements: licensed Foundry VTT 13 or 14, the dnd5e system 5.3 or later (select the modern 2024 rules) and MR Dirección 0.18.3 or later (free). Recommended: Party Corner Portraits+ for party portraits.
+   5e system: https://foundryvtt.com/packages/dnd5e
+   MR Dirección: https://github.com/ManuRomera/mr-direccion/releases
+   Party Corner Portraits+: https://github.com/ManuRomera/party-corner-portraits-plus/releases
+2. Unzip the module from Foundry/. Copy the mr-marea folder directly to Data/modules in your Foundry user-data directory, so module.json is at Data/modules/mr-marea/module.json. If your host limits file access, use its module upload or file manager. Data location: https://foundryvtt.com/article/configuration/
+3. Reload Foundry. Create a 5e test world, enable the adventure and MR Dirección under Manage Modules, then open Configure Settings and click MR · Import adventure. Choose English. Use a separate world for Spanish.
+4. Open the Director’s Guide journal and follow the opening link. Assign each pregen to its player if you use them. Check each player's view and volume before you start.
+5. In MR Dirección use Handouts to share the selected clue, or Images to pin it to the scene and remove it later. If a clue has two sides, reveal the reverse when they turn it over. No clue should be shown merely by entering the scene.
+
+UPDATING A WORLD
+Back it up before replacing the module folder. Reload afterwards. Imported documents and manually edited MR Dirección scene settings are not overwritten. If a locally edited scene is missing a handout button, add it via MR Dirección's scene editor or show its journal image. Do not delete the live world or reimport over it to refresh a picture.
+
+Credits and attribution: open CREDITS.md. Unofficial product; the game system and MR Dirección are installed separately.

@@ -1,0 +1,72 @@
+{
+  "id": "mr-marea",
+  "title": "MR- La marea de los nombres / The Tide of Names",
+  "version": "1.6.0",
+  "authors": [
+    {
+      "name": "Manuel Romera Chinchilla",
+      "url": "https://github.com/ManuRomera"
+    }
+  ],
+  "description": "<p><strong>ES ·</strong> Un pueblo se salva de la inundación pagando con la memoria de sus vecinos. Esta noche, una niña olvidada os pide que cambiéis el trato.</p><p>Aventura para cuatro personajes de nivel 1 (reglas de 2024), 100–140 min. 4 escenas ilustradas, 1 plano táctico, 8 fichas con retrato y figura, 4 ayudas, banda sonora, MR- Dirección y libro PDF. En español y en inglés.</p><p><strong>EN ·</strong> A village buys survival with its neighbours’ names. Tonight a forgotten child asks you to strike a different bargain.</p><p>An adventure for four level-1 characters (2024 rules), 100–140 min. 4 illustrated scenes, 1 tactical map, 8 sheets with portrait and figure, 4 handouts, a soundtrack, MR- Dirección and a PDF book. In Spanish and English.</p>",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs",
+    "scripts/mr-capa.mjs"
+  ],
+  "styles": [
+    "styles/book.css",
+    "styles/mr-capa.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.3",
+          "verified": "5.3"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "mr-direccion",
+        "type": "module",
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.18.3"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "party-corner-portraits-plus",
+        "type": "module",
+        "reason": "Retratos del grupo en la esquina (integración MR)",
+        "manifest": "https://github.com/ManuRomera/party-corner-portraits-plus/releases/latest/download/module.json"
+      },
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "reason": "Dados con los colores de la aventura / Dice in the adventure's colours"
+      }
+    ]
+  },
+  "license": "https://github.com/ManuRomera/mr-marea/blob/main/LICENSE.md",
+  "readme": "https://github.com/ManuRomera/mr-marea#readme",
+  "media": [
+    {
+      "type": "cover",
+      "url": "assets/cover.webp"
+    }
+  ],
+  "url": "https://github.com/ManuRomera/mr-marea",
+  "manifest": "https://github.com/ManuRomera/mr-marea/releases/latest/download/module.json",
+  "download": "https://github.com/ManuRomera/mr-marea/releases/download/v1.6.0/mr-marea.zip",
+  "changelog": "https://github.com/ManuRomera/mr-marea/blob/main/CHANGELOG.md"
+}

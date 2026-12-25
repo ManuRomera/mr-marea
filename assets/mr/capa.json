@@ -1,0 +1,55 @@
+{
+ "titulo": {
+  "es": "La marea de los nombres",
+  "en": "The Tide of Names"
+ },
+ "sinopsis": {
+  "es": "Un pueblo se salva de la inundación pagando con la memoria de sus vecinos. Esta noche, una niña olvidada os pide que cambiéis el trato.",
+  "en": "A village buys survival with its neighbours’ names. Tonight a forgotten child asks you to strike a different bargain."
+ },
+ "primera": "llegada",
+ "musica": [
+  {
+   "nombre": "Sad Trio",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3",
+   "archivo": "sad-trio.ogg"
+  },
+  {
+   "nombre": "Evening of Chaos",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening%20of%20Chaos.mp3",
+   "archivo": "evening-of-chaos.ogg"
+  },
+  {
+   "nombre": "bell 01",
+   "autor": "rubberduck (OpenGameArt)",
+   "licencia": "CC0 1.0",
+   "origen": "https://opengameart.org/content/100-cc0-sfx",
+   "archivo": "bell-01.ogg"
+  },
+  {
+   "nombre": "Gate Open 00",
+   "autor": "Little Robot Sound Factory (littlerobotsoundfactory.com)",
+   "licencia": "CC-BY 3.0",
+   "origen": "https://opengameart.org/content/horror-sound-effects-library",
+   "archivo": "gate-open-00.ogg"
+  },
+  {
+   "nombre": "The Pyre",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3",
+   "archivo": "the-pyre.ogg"
+  },
+  {
+   "nombre": "Crusade",
+   "autor": "Kevin MacLeod (incompetech.com)",
+   "licencia": "CC-BY 4.0",
+   "origen": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crusade.mp3",
+   "archivo": "crusade.ogg"
+  }
+ ]
+}

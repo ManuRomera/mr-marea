@@ -1,0 +1,20 @@
+.mr-pack-install{padding:1rem;min-width:min(420px,85vw)}
+.mr-pack-install button{margin:.3rem;min-height:2.55rem}
+.mr-pack-install button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.mr-pack-book h3{border-bottom:1px solid color-mix(in srgb,#8e483e 70%,currentColor);padding-bottom:.18rem}
+.mr-pack-book blockquote{border-inline-start:3px solid #8e483e;margin-inline:0;padding:.3rem .8rem}
+.mr-pack-book img{max-width:100%;height:auto;object-fit:contain}
+.mr-pack-book figure{margin:.6em 0}
+.mr-pack-glance{display:grid;grid-template-columns:fit-content(36%) minmax(0,1fr);margin:.55em 0;gap:.22em .55em;padding:.4em .65em;border-inline-start:3px solid #8e483e;background:color-mix(in srgb,#8e483e 12%,transparent)}
+.mr-pack-glance dt{font-weight:bold;overflow-wrap:anywhere}
+.mr-pack-glance dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.mr-pack-scene{margin-block:1em}
+.mr-pack-links{display:flex;flex-wrap:wrap;gap:.25rem .4rem}
+.mr-pack-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.55rem}
+.mr-pack-detail{min-width:0;padding:.6rem;border:1px solid color-mix(in srgb,currentColor 34%,transparent);border-radius:.3rem}
+.mr-pack-detail img{display:block;width:auto;max-height:12rem;margin:auto}
+.mr-pack-detail figcaption{margin-top:.45rem;overflow-wrap:anywhere}
+.mr-pack-npc{margin-block:1rem}
+.mr-pack-npc-content{display:flex;align-items:flex-start;flex-wrap:wrap;gap:.45rem}
+.mr-pack-npc-content img{width:clamp(2.5rem,15vw,5.25rem);aspect-ratio:1;object-fit:cover;border-radius:50%}
+.mr-pack-npc-content .mr-pack-glance{flex:1 1 13rem;margin:0}
